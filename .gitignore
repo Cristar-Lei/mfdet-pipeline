@@ -1,0 +1,85 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+**/auth.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.npm-cache/
+src/frontend/node_modules/
+src/frontend/dist/
+src/model/host_model/local/*
+!src/model/host_model/local/.gitkeep
+!src/model/host_model/local/README.md
+
+# Runtime data
+src/model/min_model/data/processed/
+src/gateway/codex-gateway/runtime/
+src/gateway/codex-gateway/logs/
+src/gateway/codex-gateway/.codex-workspace-bot/
+src/gateway/codex-gateway/graphify-out/
+src/gateway/codex-gateway/docs/archive/
+.mfdet/cache/
+.mfdet/memory/
+.mfdet/agent/
+*.log
+*.pid
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+.coverage
+htmlcov/
+coverage.out
+
+# Editors and operating systems
+.idea/
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build and archive output
+build/
+dist/
+*.egg
+*.tar.gz
+*.zip
+!demo_output/input/mfdet-batch-sample.zip
+wheels/*.whl
+
+# Model weights and export artifacts
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+
+# Third-party dataset images and annotations
+src/model/min_model/data/origin/
+src/model/min_model/data/Annotation/
+
+# Local optional component with unconfirmed upstream license
+src/gateway/codex-gateway/
+scripts/ops/configure-all.ps1
+scripts/ops/configure-all.cmd
+一键可视化配置.cmd
+
+# Local staging folders for manual GitHub web upload
+github_web_upload/

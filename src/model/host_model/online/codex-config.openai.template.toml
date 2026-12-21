@@ -1,0 +1,12 @@
+# Copy to src/gateway/codex-gateway/runtime/home/.codex/config.toml when using OPENAI_API_KEY.
+# Values must stay in .env; this file never contains a plaintext API key.
+
+model = "gpt-5"
+model_provider = "openai_api"
+model_reasoning_effort = "medium"
+
+[model_providers.openai_api]
+name = "OpenAI API"
+base_url = "https://api.openai.com/v1"
+env_key = "OPENAI_API_KEY"
+wire_api = "responses"

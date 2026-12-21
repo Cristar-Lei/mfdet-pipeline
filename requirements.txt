@@ -1,0 +1,21 @@
+# 磁粉检测 Skills Pipeline 依赖
+# 建议使用 Python 3.10+。
+# PyTorch 可根据 CPU/CUDA 环境先单独安装：
+# https://pytorch.org/get-started/locally/
+
+torch>=2.0
+torchvision>=0.15
+opencv-python-headless>=4.8
+Pillow>=9.0
+numpy>=1.24
+flask>=2.3
+requests>=2.28
+
+# 可选：CLIP 零样本分类
+# pip install git+https://github.com/openai/CLIP.git
+
+# 可选：阿里云 DashScope LLM
+# dashscope>=1.10
+
+# 可选：Redis 任务队列
+# redis

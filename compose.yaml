@@ -1,0 +1,45 @@
+name: mfdet-inspection-workbench
+
+services:
+  mfdet-inspection-workbench:
+    image: mfdet-inspection-workbench:${MFDET_TAG:-latest}
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        APP_VERSION: ${MFDET_TAG:-latest}
+        NODE_IMAGE: ${NODE_IMAGE:-docker.m.daocloud.io/library/node:22-alpine}
+        PYTHON_IMAGE: ${PYTHON_IMAGE:-docker.m.daocloud.io/library/python:3.11-slim}
+        NPM_REGISTRY: ${NPM_REGISTRY:-https://registry.npmmirror.com}
+        PIP_INDEX_URL: ${PIP_INDEX_URL:-https://pypi.tuna.tsinghua.edu.cn/simple}
+        TORCH_INDEX_URL: ${TORCH_INDEX_URL:-https://download.pytorch.org/whl/cpu}
+        TORCH_FIND_LINKS: ${TORCH_FIND_LINKS:-https://mirrors.aliyun.com/pytorch-wheels/cpu/}
+        TORCH_VERSION: ${TORCH_VERSION:-2.6.0+cpu}
+        TORCHVISION_VERSION: ${TORCHVISION_VERSION:-0.21.0+cpu}
+        APT_MIRROR: ${APT_MIRROR:-http://mirrors.aliyun.com/debian}
+        APT_SECURITY_MIRROR: ${APT_SECURITY_MIRROR:-http://mirrors.aliyun.com/debian-security}
+    container_name: mfdet-inspection-workbench
+    ports:
+      - "${MFDET_PORT:-5000}:5000"
+    environment:
+      WEB_PORT: 5000
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      LLM_PROVIDER: ${LLM_PROVIDER:-auto}
+      MIMO_API_KEY: ${MIMO_API_KEY:-}
+      MIMO_MODEL: ${MIMO_MODEL:-mimo-v2-flash}
+      MIMO_BASE_URL: ${MIMO_BASE_URL:-https://api.mimo-v2.com/v1}
+      DASHSCOPE_API_KEY: ${DASHSCOPE_API_KEY:-}
+      DASHSCOPE_MODEL: ${DASHSCOPE_MODEL:-qwen-turbo}
+      MFDET_AGENT_TOKEN: ${MFDET_AGENT_TOKEN:-}
+    volumes:
+      - mfdet-memory:/app/.mfdet/memory
+      - mfdet-cache:/app/.mfdet/cache
+      - mfdet-agent:/app/.mfdet/agent
+      - mfdet-checkpoints:/app/src/model/min_model/data/checkpoints
+    restart: unless-stopped
+
+volumes:
+  mfdet-memory:
+  mfdet-cache:
+  mfdet-agent:
+  mfdet-checkpoints:

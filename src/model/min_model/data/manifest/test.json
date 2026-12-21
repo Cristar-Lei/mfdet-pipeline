@@ -1,0 +1,8462 @@
+[
+  {
+    "filename": "crazing_207.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_207.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          2,
+          43,
+          170,
+          125
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "rolled-in_scale_182.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_182.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          63,
+          59,
+          193,
+          171
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "rolled-in_scale_53.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_53.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          130,
+          36,
+          187,
+          177
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          117,
+          1,
+          194,
+          33
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_23.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_23.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          6,
+          171,
+          112
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          122,
+          180,
+          200
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "crazing_111.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_111.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          37,
+          28,
+          167,
+          109
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          119,
+          12,
+          199,
+          126
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "scratches_70.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_70.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          126,
+          5,
+          145,
+          191
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          164,
+          1,
+          176,
+          191
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "rolled-in_scale_103.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_103.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          101,
+          1,
+          133,
+          18
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          93,
+          75,
+          200,
+          176
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "inclusion_253.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_253.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          133,
+          1,
+          155,
+          124
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "pitted_surface_4.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_4.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          19,
+          2,
+          150,
+          199
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "rolled-in_scale_102.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_102.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          122,
+          21,
+          153,
+          49
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          66,
+          65,
+          132,
+          98
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          96,
+          114,
+          169,
+          149
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          84,
+          151,
+          178,
+          199
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_138.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_138.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          26,
+          63,
+          141,
+          142
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          56,
+          19,
+          115,
+          66
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "patches_182.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_182.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          50,
+          16,
+          136,
+          139
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "crazing_217.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_217.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          25,
+          52,
+          199,
+          92
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          110,
+          99,
+          195,
+          190
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "inclusion_243.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_243.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          56,
+          41,
+          74,
+          88
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          10,
+          72,
+          40,
+          149
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          134,
+          52,
+          153,
+          114
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "inclusion_286.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_286.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          46,
+          4,
+          68,
+          70
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          40,
+          66,
+          68,
+          200
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "crazing_51.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_51.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          53,
+          120,
+          200,
+          160
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          70,
+          1,
+          177,
+          55
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "pitted_surface_120.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_120.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          72,
+          198
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          79,
+          1,
+          160,
+          197
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "pitted_surface_242.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_242.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          18,
+          89,
+          188
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          61,
+          1,
+          200,
+          177
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "patches_97.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_97.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          75,
+          51,
+          133,
+          145
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          90,
+          146,
+          130,
+          193
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "patches_247.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_247.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          8,
+          56,
+          44,
+          199
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          95,
+          1,
+          171,
+          193
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "scratches_74.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_74.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          143,
+          123,
+          160,
+          196
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          174,
+          65,
+          188,
+          196
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "rolled-in_scale_257.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_257.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          1,
+          37,
+          68,
+          200
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          100,
+          107,
+          156,
+          198
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          101,
+          31,
+          166,
+          109
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "scratches_47.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_47.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          28,
+          44,
+          52,
+          199
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "patches_133.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_133.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          58,
+          1,
+          130,
+          38
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          103,
+          35,
+          136,
+          94
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          64,
+          172,
+          131,
+          199
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "rolled-in_scale_63.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_63.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          54,
+          9,
+          108,
+          66
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          100,
+          69,
+          158,
+          148
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "inclusion_2.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_2.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          23,
+          98,
+          39,
+          132
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          108,
+          128,
+          123,
+          156
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          106,
+          166,
+          132,
+          199
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "rolled-in_scale_290.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_290.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          1,
+          1,
+          126,
+          77
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          23,
+          113,
+          120,
+          198
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "scratches_45.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_45.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          1,
+          78,
+          199,
+          100
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_140.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_140.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          87,
+          1,
+          128,
+          199
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          52,
+          83,
+          66,
+          120
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          19,
+          112,
+          39,
+          189
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          179,
+          71,
+          195,
+          156
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_182.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_182.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          54,
+          1,
+          86,
+          199
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_219.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_219.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          110,
+          93,
+          133,
+          179
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          87,
+          52,
+          108,
+          91
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "patches_69.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_69.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          39,
+          145,
+          87,
+          200
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          109,
+          147,
+          155,
+          200
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "rolled-in_scale_137.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_137.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          50,
+          74,
+          95,
+          106
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          99,
+          158,
+          145,
+          200
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "pitted_surface_261.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_261.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          51,
+          6,
+          197,
+          157
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          104,
+          59,
+          199
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          4,
+          1,
+          33,
+          30
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "scratches_246.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_246.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          2,
+          157,
+          180,
+          171
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_133.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_133.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          69,
+          1,
+          140,
+          200
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "pitted_surface_31.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_31.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          200,
+          199
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "pitted_surface_165.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_165.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          159,
+          198
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          155,
+          21,
+          195,
+          187
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "rolled-in_scale_235.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_235.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          14,
+          83,
+          102,
+          159
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          23,
+          12,
+          111,
+          66
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_65.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_65.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          3,
+          2,
+          96,
+          62
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          5,
+          78,
+          103,
+          199
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          124,
+          3,
+          199,
+          162
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "crazing_60.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_60.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          110,
+          134,
+          200,
+          199
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          30,
+          43,
+          200,
+          131
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "scratches_160.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_160.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          30,
+          1,
+          66,
+          133
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          71,
+          1,
+          101,
+          105
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          94,
+          78,
+          113,
+          200
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "pitted_surface_270.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_270.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          53,
+          3,
+          196,
+          197
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "scratches_150.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_150.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          126,
+          1,
+          144,
+          199
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "crazing_226.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_226.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          2,
+          143,
+          172,
+          196
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          19,
+          174,
+          145
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "pitted_surface_185.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_185.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          5,
+          1,
+          200,
+          197
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "rolled-in_scale_98.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_98.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          9,
+          12,
+          84,
+          93
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          122,
+          49,
+          196,
+          200
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          17,
+          160,
+          82,
+          196
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_257.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_257.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          27,
+          101,
+          90
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          12,
+          1,
+          160,
+          30
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          9,
+          149,
+          186,
+          198
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "scratches_50.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_50.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          34,
+          1,
+          67,
+          198
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_255.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_255.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          1,
+          138,
+          199,
+          166
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_273.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_273.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          27,
+          93,
+          46,
+          151
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          26,
+          27,
+          48,
+          96
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "crazing_205.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_205.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          26,
+          144,
+          83,
+          198
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "inclusion_270.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_270.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          26,
+          1,
+          64,
+          199
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "patches_125.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_125.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          160,
+          33,
+          200
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          128,
+          1,
+          184,
+          111
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "patches_228.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_228.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          13,
+          110,
+          70,
+          176
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          79,
+          12,
+          160,
+          198
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "crazing_35.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_35.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          47,
+          200,
+          99
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          87,
+          101,
+          200,
+          169
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          102,
+          1,
+          200,
+          44
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "crazing_134.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_134.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          33,
+          26,
+          133,
+          80
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          40,
+          89,
+          141,
+          148
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "pitted_surface_19.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_19.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          9,
+          1,
+          61,
+          197
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          77,
+          1,
+          199,
+          200
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "patches_156.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_156.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          94,
+          61,
+          127,
+          86
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          92,
+          105,
+          129,
+          189
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "rolled-in_scale_122.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_122.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          20,
+          39,
+          75,
+          154
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          143,
+          1,
+          187,
+          23
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_10.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_10.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          60,
+          20,
+          194,
+          69
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          9,
+          84,
+          197,
+          198
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "pitted_surface_267.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_267.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          49,
+          3,
+          200,
+          173
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          4,
+          10,
+          90,
+          185
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "pitted_surface_283.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_283.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          2,
+          9,
+          185,
+          198
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "inclusion_126.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_126.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          2,
+          88,
+          40,
+          160
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          24,
+          1,
+          43,
+          42
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          50,
+          1,
+          85,
+          86
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          94,
+          175,
+          106,
+          198
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          56,
+          57,
+          74,
+          102
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "scratches_154.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_154.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          56,
+          97,
+          77,
+          200
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          98,
+          14,
+          115,
+          105
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          126,
+          10,
+          148,
+          186
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "patches_248.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_248.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          10,
+          1,
+          73,
+          68
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          17,
+          104,
+          75,
+          200
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          159,
+          1,
+          198,
+          36
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          121,
+          26,
+          179,
+          73
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          141,
+          79,
+          179,
+          121
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "scratches_227.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_227.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          74,
+          33,
+          100,
+          200
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_76.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_76.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          160,
+          34,
+          173,
+          199
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_28.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_28.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          8,
+          14,
+          24,
+          98
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          9,
+          144,
+          22,
+          199
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_193.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_193.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          121,
+          1,
+          139,
+          134
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "rolled-in_scale_197.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_197.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          19,
+          94,
+          67,
+          161
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          21,
+          179,
+          68,
+          199
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          87,
+          122,
+          159,
+          200
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          100,
+          1,
+          157,
+          40
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "patches_109.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_109.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          124,
+          23,
+          153
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          67,
+          20,
+          130,
+          170
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          176,
+          116,
+          200,
+          157
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "rolled-in_scale_171.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_171.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          47,
+          89,
+          158,
+          197
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          39,
+          27,
+          158,
+          94
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_295.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_295.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          10,
+          4,
+          162,
+          76
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          6,
+          72,
+          167,
+          157
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "pitted_surface_224.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_224.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          3,
+          177,
+          200
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "inclusion_158.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_158.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          79,
+          46,
+          101,
+          136
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          130,
+          78,
+          198,
+          198
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "scratches_153.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_153.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          114,
+          106,
+          127,
+          199
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          83,
+          108,
+          96,
+          198
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "pitted_surface_211.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_211.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          75,
+          1,
+          199,
+          171
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "inclusion_44.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_44.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          32,
+          77,
+          65,
+          181
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          49,
+          32,
+          70,
+          73
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          116,
+          6,
+          162,
+          199
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "rolled-in_scale_75.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_75.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          44,
+          86,
+          172,
+          159
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          37,
+          11,
+          97,
+          97
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "rolled-in_scale_8.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_8.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          28,
+          124,
+          166,
+          186
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          96,
+          25,
+          149,
+          107
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_104.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_104.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          4,
+          4,
+          110,
+          136
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          142,
+          10,
+          197,
+          56
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          137,
+          42,
+          199,
+          116
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          78,
+          169,
+          118,
+          200
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "pitted_surface_125.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_125.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          136,
+          2,
+          198,
+          197
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          4,
+          2,
+          130,
+          111
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "inclusion_12.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_12.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          18,
+          4,
+          62,
+          198
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          75,
+          38,
+          111,
+          182
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          138,
+          150,
+          159,
+          198
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          114,
+          100,
+          127,
+          130
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          149,
+          1,
+          186,
+          124
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "patches_90.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_90.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          69,
+          7,
+          162,
+          200
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          130,
+          120,
+          182,
+          200
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          20,
+          103,
+          73,
+          161
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "patches_10.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_10.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          9,
+          88,
+          49,
+          140
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          124,
+          1,
+          173,
+          117
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "scratches_98.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_98.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          6,
+          130,
+          199,
+          146
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_60.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_60.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          1,
+          165,
+          198,
+          195
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "rolled-in_scale_20.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_20.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          28,
+          104,
+          77,
+          183
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          107,
+          38,
+          199,
+          194
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          106,
+          1,
+          150,
+          33
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "scratches_166.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_166.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          24,
+          1,
+          56,
+          199
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          75,
+          1,
+          94,
+          199
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          160,
+          107,
+          171,
+          198
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          180,
+          1,
+          193,
+          99
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_284.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_284.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          1,
+          100,
+          123,
+          124
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          151,
+          108,
+          199,
+          124
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_132.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_132.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          103,
+          1,
+          120,
+          96
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          2,
+          100,
+          196,
+          194
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          133,
+          1,
+          200,
+          198
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "pitted_surface_279.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_279.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          64,
+          14,
+          200,
+          193
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          45,
+          33,
+          67,
+          63
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          112,
+          27,
+          158
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "rolled-in_scale_276.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_276.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          78,
+          1,
+          133,
+          47
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          1,
+          32,
+          49,
+          76
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_4.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_4.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          10,
+          3,
+          197,
+          108
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          15,
+          110,
+          197,
+          198
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "rolled-in_scale_78.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_78.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          83,
+          11,
+          179,
+          69
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          95,
+          80,
+          178,
+          197
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "scratches_223.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_223.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          59,
+          8,
+          81,
+          105
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          127,
+          108,
+          144,
+          200
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          160,
+          5,
+          195,
+          196
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "crazing_12.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_12.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          1,
+          141,
+          50
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          107,
+          119,
+          162
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "pitted_surface_39.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_39.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          200,
+          200
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "inclusion_292.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_292.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          3,
+          46,
+          18,
+          74
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          77,
+          27,
+          99,
+          82
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          83,
+          89,
+          108,
+          166
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          1,
+          106,
+          15,
+          144
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          79,
+          81,
+          89,
+          116
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          93,
+          164,
+          108,
+          200
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          184,
+          80,
+          198,
+          113
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "pitted_surface_264.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_264.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          196,
+          149
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "pitted_surface_151.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_151.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          2,
+          88,
+          197
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          76,
+          8,
+          194,
+          196
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "rolled-in_scale_117.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_117.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          146,
+          113,
+          200,
+          192
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "patches_262.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_262.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          81,
+          82,
+          149,
+          200
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          112,
+          40,
+          187
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          14,
+          53,
+          53,
+          101
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "patches_269.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_269.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          2,
+          52,
+          53,
+          151
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          115,
+          40,
+          159,
+          174
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          115,
+          169,
+          158,
+          200
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "crazing_216.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_216.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          97,
+          53,
+          197
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          23,
+          1,
+          180,
+          93
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          55,
+          86,
+          197,
+          190
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "rolled-in_scale_118.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_118.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          83,
+          151,
+          123,
+          200
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          81,
+          66,
+          133,
+          128
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          77,
+          6,
+          121,
+          49
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "scratches_85.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_85.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          103,
+          15,
+          118,
+          197
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          172,
+          33,
+          180,
+          198
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "rolled-in_scale_273.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_273.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          18,
+          103,
+          105,
+          187
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          10,
+          1,
+          99,
+          88
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "scratches_209.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_209.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          53,
+          1,
+          69,
+          132
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          114,
+          1,
+          144,
+          147
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          115,
+          47,
+          199,
+          94
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_123.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_123.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          45,
+          56,
+          76,
+          198
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          72,
+          1,
+          96,
+          78
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "rolled-in_scale_176.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_176.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          74,
+          16,
+          121,
+          70
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          119,
+          72,
+          170,
+          159
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "inclusion_110.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_110.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          98,
+          1,
+          127,
+          77
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          95,
+          120,
+          138,
+          198
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          144,
+          1,
+          178,
+          198
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "crazing_300.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_300.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          2,
+          1,
+          169,
+          66
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          69,
+          186,
+          145
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          98,
+          90,
+          192,
+          197
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "crazing_186.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_186.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          54,
+          91,
+          178,
+          169
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          4,
+          103,
+          177
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          41,
+          15,
+          184,
+          94
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "scratches_141.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_141.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          132,
+          1,
+          178,
+          199
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          62,
+          50,
+          85,
+          116
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          96,
+          17,
+          108,
+          50
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          38,
+          1,
+          58,
+          49
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          18,
+          64,
+          45,
+          109
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "crazing_267.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_267.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          12,
+          5,
+          177,
+          56
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          48,
+          131,
+          94
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          3,
+          95,
+          88,
+          182
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "pitted_surface_199.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_199.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          30,
+          5,
+          159,
+          192
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "pitted_surface_228.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_228.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          11,
+          16,
+          150,
+          199
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          138,
+          20,
+          199,
+          199
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "crazing_84.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_84.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          31,
+          90,
+          182,
+          198
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "scratches_268.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_268.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          1,
+          122,
+          93,
+          133
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          1,
+          149,
+          197,
+          165
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "patches_226.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_226.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          31,
+          80,
+          81,
+          164
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          115,
+          24,
+          192,
+          96
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "patches_295.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_295.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          6,
+          1,
+          85,
+          191
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          144,
+          1,
+          200,
+          124
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          143,
+          118,
+          183,
+          198
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "pitted_surface_95.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_95.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          199,
+          199
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "patches_79.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_79.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          47,
+          47,
+          128,
+          149
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          102,
+          157,
+          133,
+          196
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          83,
+          1,
+          121,
+          45
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "pitted_surface_97.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_97.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          200,
+          199
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "scratches_125.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_125.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          20,
+          52,
+          196,
+          156
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_43.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_43.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          18,
+          120,
+          41,
+          195
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          1,
+          1,
+          23,
+          196
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          29,
+          22,
+          57,
+          182
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          96,
+          72,
+          124,
+          160
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          148,
+          50,
+          177,
+          149
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          102,
+          1,
+          122,
+          37
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          52,
+          3,
+          78,
+          79
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          165,
+          1,
+          184,
+          38
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "pitted_surface_282.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_282.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          9,
+          11,
+          103,
+          167
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          71,
+          18,
+          192,
+          189
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "scratches_77.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_77.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          169,
+          1,
+          184,
+          198
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          104,
+          40,
+          115,
+          198
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_121.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_121.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          11,
+          1,
+          42,
+          199
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          139,
+          7,
+          164,
+          143
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          170,
+          16,
+          199,
+          109
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_284.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_284.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          20,
+          10,
+          38,
+          74
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          25,
+          106,
+          43,
+          135
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          166,
+          33,
+          198,
+          107
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "scratches_92.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_92.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          35,
+          2,
+          52,
+          199
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          60,
+          31,
+          90,
+          192
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          173,
+          169,
+          190,
+          200
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_47.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_47.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          103,
+          11,
+          136,
+          198
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          139,
+          1,
+          172,
+          181
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          99,
+          1,
+          122,
+          47
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "crazing_92.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_92.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          8,
+          38,
+          180,
+          105
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          9,
+          109,
+          191,
+          197
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "pitted_surface_134.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_134.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          166,
+          118
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "rolled-in_scale_203.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_203.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          88,
+          145,
+          121,
+          195
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          113,
+          84,
+          149,
+          115
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          21,
+          93,
+          77,
+          138
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "patches_289.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_289.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          10,
+          39,
+          90
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          2,
+          96,
+          37,
+          199
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          114,
+          101,
+          193,
+          181
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          150,
+          18,
+          179,
+          46
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          52,
+          68,
+          85,
+          110
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "pitted_surface_209.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_209.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          45,
+          30,
+          196,
+          196
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          173,
+          4,
+          200,
+          38
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "rolled-in_scale_227.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_227.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          57,
+          22,
+          122,
+          134
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          44,
+          110,
+          184,
+          198
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "inclusion_220.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_220.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          53,
+          11,
+          96,
+          199
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          41,
+          5,
+          57,
+          33
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "patches_139.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_139.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          40,
+          85,
+          107,
+          188
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          135,
+          124,
+          190,
+          179
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          62,
+          11,
+          87,
+          55
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "rolled-in_scale_72.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_72.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          10,
+          21,
+          110,
+          108
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          9,
+          169,
+          59,
+          200
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          153,
+          79,
+          199,
+          105
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "pitted_surface_64.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_64.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          200,
+          198
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "inclusion_218.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_218.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          56,
+          71,
+          93,
+          144
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          109,
+          65,
+          139,
+          145
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          89,
+          73,
+          113,
+          112
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "crazing_220.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_220.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          3,
+          117,
+          146,
+          194
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          78,
+          19,
+          178,
+          131
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "inclusion_52.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_52.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          81,
+          1,
+          124,
+          197
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "patches_299.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_299.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          89,
+          26,
+          170,
+          181
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          1,
+          46,
+          34
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          73,
+          54,
+          200
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "patches_140.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_140.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          5,
+          1,
+          70,
+          56
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          20,
+          118,
+          65,
+          192
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          82,
+          127,
+          141,
+          193
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          98,
+          1,
+          154,
+          42
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          154,
+          10,
+          200,
+          199
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "scratches_232.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_232.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          143,
+          74,
+          160,
+          179
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          37,
+          69,
+          170,
+          82
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_84.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_84.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          142,
+          19,
+          153,
+          196
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_251.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_251.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          115,
+          50,
+          133,
+          113
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "crazing_201.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_201.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          16,
+          79,
+          143,
+          193
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          31,
+          35,
+          160,
+          88
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "scratches_18.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_18.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          46,
+          22,
+          58,
+          128
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_165.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_165.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          61,
+          1,
+          97,
+          166
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          109,
+          1,
+          129,
+          198
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "patches_157.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_157.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          50,
+          1,
+          148,
+          190
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          1,
+          37,
+          106
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "rolled-in_scale_281.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_281.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          96,
+          69,
+          151,
+          198
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          96,
+          1,
+          142,
+          62
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          120,
+          166,
+          166,
+          200
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "inclusion_233.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_233.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          171,
+          63,
+          188,
+          113
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          14,
+          64,
+          32,
+          106
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          16,
+          121,
+          33,
+          155
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          43,
+          68,
+          75,
+          128
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          67,
+          14,
+          81,
+          56
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          33,
+          23,
+          49,
+          76
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "pitted_surface_45.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_45.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          197,
+          140
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "rolled-in_scale_288.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_288.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          45,
+          13,
+          151,
+          198
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          59,
+          6,
+          162,
+          92
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "rolled-in_scale_199.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_199.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          4,
+          3,
+          90,
+          79
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          105,
+          22,
+          169,
+          175
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          44,
+          114,
+          112,
+          165
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "inclusion_56.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_56.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          9,
+          1,
+          51,
+          180
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          51,
+          1,
+          79,
+          198
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "patches_259.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_259.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          124,
+          62,
+          187
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          78,
+          8,
+          119,
+          36
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          7,
+          49,
+          52,
+          152
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          34,
+          47,
+          68,
+          81
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          171,
+          8,
+          199,
+          26
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "pitted_surface_140.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_140.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          106,
+          1,
+          200,
+          197
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          2,
+          1,
+          73,
+          193
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "inclusion_13.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_13.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          60,
+          1,
+          98,
+          198
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          106,
+          2,
+          153,
+          73
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          160,
+          36,
+          194,
+          187
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          111,
+          77,
+          136,
+          118
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          112,
+          126,
+          139,
+          200
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "scratches_94.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_94.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          93,
+          1,
+          115,
+          199
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          22,
+          97,
+          42,
+          199
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          120,
+          35,
+          145,
+          173
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          71,
+          95,
+          85,
+          121
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          72,
+          144,
+          84,
+          172
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "rolled-in_scale_93.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_93.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          84,
+          100,
+          163,
+          200
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          57,
+          54,
+          178,
+          149
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "pitted_surface_273.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_273.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          56,
+          16,
+          199,
+          200
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "inclusion_144.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_144.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          128,
+          13,
+          142,
+          41
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          113,
+          69,
+          134,
+          123
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          116,
+          122,
+          130,
+          151
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          117,
+          171,
+          130,
+          198
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "rolled-in_scale_19.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_19.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          1,
+          50,
+          55,
+          197
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          125,
+          11,
+          178,
+          192
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "rolled-in_scale_141.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_141.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          9,
+          28,
+          121,
+          110
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          134,
+          47,
+          192,
+          188
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_230.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_230.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          36,
+          28,
+          181,
+          107
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          104,
+          112,
+          182
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "rolled-in_scale_213.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_213.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          51,
+          89,
+          179,
+          199
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "rolled-in_scale_279.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_279.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          33,
+          60,
+          115,
+          195
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          30,
+          5,
+          135,
+          59
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          120,
+          38,
+          189,
+          150
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "rolled-in_scale_42.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_42.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          82,
+          77,
+          155,
+          198
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          71,
+          8,
+          138,
+          36
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "inclusion_50.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_50.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          77,
+          1,
+          118,
+          196
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "rolled-in_scale_254.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_254.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          55,
+          110,
+          146,
+          198
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "inclusion_215.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_215.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          77,
+          1,
+          126,
+          199
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          59,
+          136,
+          83,
+          199
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          61,
+          13,
+          82,
+          63
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "patches_213.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_213.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          104,
+          1,
+          165,
+          112
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          16,
+          1,
+          65,
+          64
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "patches_241.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_241.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          71,
+          41,
+          125,
+          177
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "inclusion_129.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_129.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          163,
+          108,
+          190,
+          160
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          23,
+          143,
+          41,
+          199
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          44,
+          1,
+          92,
+          118
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          80,
+          96,
+          99,
+          128
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "patches_231.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_231.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          1,
+          63,
+          69
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          64,
+          1,
+          149,
+          130
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          65,
+          143,
+          124,
+          185
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          115,
+          44,
+          200
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          179,
+          127,
+          200,
+          160
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          83,
+          1,
+          161,
+          37
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "scratches_287.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_287.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          156,
+          1,
+          187,
+          199
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "rolled-in_scale_190.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_190.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          1,
+          77,
+          45,
+          155
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          89,
+          99,
+          185,
+          193
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          62,
+          1,
+          177,
+          42
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "pitted_surface_124.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_124.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          103,
+          135
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          117,
+          1,
+          195,
+          54
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "scratches_6.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_6.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          89,
+          17,
+          153,
+          198
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          151,
+          46,
+          164,
+          137
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          151,
+          140,
+          161,
+          200
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_53.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_53.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          144,
+          1,
+          184,
+          198
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "crazing_285.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_285.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          108,
+          18,
+          198,
+          120
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          11,
+          83,
+          65
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          86,
+          118,
+          197,
+          196
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "scratches_80.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_80.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          139,
+          1,
+          152,
+          199
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "crazing_246.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_246.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          4,
+          1,
+          200,
+          60
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          41,
+          109,
+          199,
+          173
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          73,
+          169,
+          124
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          23,
+          19,
+          179,
+          90
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "inclusion_92.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_92.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          120,
+          58,
+          154,
+          180
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          148,
+          45,
+          170,
+          84
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          29,
+          32,
+          61,
+          77
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          79,
+          1,
+          96,
+          37
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "scratches_174.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_174.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          20,
+          1,
+          37,
+          199
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          121,
+          15,
+          138,
+          200
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          168,
+          23,
+          180,
+          200
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_249.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_249.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          50,
+          1,
+          75,
+          79
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          43,
+          69,
+          72,
+          200
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "rolled-in_scale_238.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_238.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          29,
+          27,
+          153,
+          171
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          38,
+          138,
+          128,
+          195
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_183.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_183.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          47,
+          107,
+          190,
+          183
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          109,
+          66,
+          200,
+          146
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          7,
+          34,
+          111,
+          124
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "crazing_227.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_227.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          12,
+          26,
+          199,
+          96
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          130,
+          1,
+          200,
+          125
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          34,
+          33,
+          168,
+          159
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "rolled-in_scale_47.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_47.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          48,
+          17,
+          99,
+          91
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          33,
+          103,
+          109,
+          199
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "inclusion_183.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_183.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          124,
+          1,
+          180,
+          197
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "pitted_surface_83.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_83.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          2,
+          1,
+          95,
+          199
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          102,
+          1,
+          199,
+          200
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "patches_225.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_225.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          73,
+          46,
+          145,
+          157
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "rolled-in_scale_159.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_159.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          31,
+          59,
+          74,
+          161
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "rolled-in_scale_178.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_178.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          5,
+          45,
+          79,
+          183
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          63,
+          16,
+          162,
+          56
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          1,
+          1,
+          59,
+          56
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "scratches_278.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_278.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          1,
+          7,
+          199,
+          37
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          1,
+          158,
+          62,
+          176
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          1,
+          60,
+          170,
+          75
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "patches_1.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_1.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          43,
+          10,
+          106,
+          97
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          32,
+          91,
+          81,
+          148
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          23,
+          156,
+          62,
+          198
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "pitted_surface_36.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_36.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          200,
+          198
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "crazing_244.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_244.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          57,
+          192,
+          122
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          36,
+          6,
+          195,
+          89
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          8,
+          127,
+          198,
+          192
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "patches_257.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_257.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          10,
+          131,
+          60,
+          175
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          2,
+          85,
+          65,
+          126
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          13,
+          42,
+          89
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          134,
+          23,
+          199,
+          134
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "crazing_59.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_59.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          67,
+          72,
+          200,
+          136
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "pitted_surface_278.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_278.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          42,
+          14,
+          189,
+          194
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "pitted_surface_135.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_135.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          2,
+          86,
+          193
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          112,
+          1,
+          199,
+          198
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "rolled-in_scale_94.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_94.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          86,
+          9,
+          154,
+          162
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_179.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_179.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          7,
+          110,
+          79
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          72,
+          80,
+          151
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "scratches_236.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_236.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          44,
+          90,
+          189,
+          106
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          150,
+          48,
+          190,
+          71
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          1,
+          117,
+          124,
+          135
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          155,
+          25,
+          165,
+          110
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_46.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_46.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          27,
+          1,
+          54,
+          167
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          59,
+          9,
+          97,
+          196
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "rolled-in_scale_131.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_131.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          72,
+          30,
+          164,
+          117
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          32,
+          105,
+          163,
+          173
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          25,
+          35,
+          91,
+          136
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "patches_193.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_193.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          62,
+          4,
+          136,
+          72
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          72,
+          96,
+          125,
+          167
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          130,
+          76,
+          195,
+          200
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          107,
+          35,
+          179,
+          75
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "scratches_40.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_40.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          121,
+          1,
+          144,
+          199
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "patches_220.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_220.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          151,
+          39,
+          200
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          3,
+          16,
+          103,
+          145
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          92,
+          9,
+          197,
+          82
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          91,
+          77,
+          170,
+          198
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "crazing_278.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_278.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          27,
+          131,
+          72
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          36,
+          68,
+          193,
+          150
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          20,
+          123,
+          199,
+          179
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          1,
+          91,
+          34
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "patches_26.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_26.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          80,
+          11,
+          189,
+          143
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          136,
+          153,
+          185,
+          195
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          1,
+          132,
+          51,
+          200
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          2,
+          3,
+          70,
+          129
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "crazing_27.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_27.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          75,
+          18,
+          199,
+          72
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          6,
+          74,
+          116,
+          190
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "scratches_90.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_90.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          170,
+          52,
+          191,
+          199
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          142,
+          113,
+          154,
+          198
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "patches_18.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_18.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          42,
+          1,
+          108,
+          78
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          116,
+          47,
+          183,
+          108
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          50,
+          116,
+          97,
+          200
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "scratches_156.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_156.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          46,
+          1,
+          81,
+          200
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          102,
+          65,
+          117,
+          200
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_225.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_225.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          28,
+          2,
+          64,
+          194
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          68,
+          14,
+          84,
+          74
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "inclusion_115.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_115.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          16,
+          59,
+          37,
+          113
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          45,
+          86,
+          65,
+          195
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          41,
+          1,
+          82,
+          137
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          105,
+          74,
+          138,
+          198
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          144,
+          120,
+          172,
+          181
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          145,
+          1,
+          159,
+          30
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          148,
+          80,
+          163,
+          124
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "scratches_68.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_68.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          5,
+          30,
+          27,
+          198
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          32,
+          44,
+          51,
+          162
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          108,
+          62,
+          123,
+          195
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "patches_186.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_186.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          37,
+          1,
+          102,
+          131
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          122,
+          56,
+          200,
+          159
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          57,
+          140,
+          119,
+          198
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "patches_68.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_68.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          21,
+          32,
+          58,
+          110
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          160,
+          13,
+          199,
+          67
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          37,
+          163,
+          70,
+          200
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "rolled-in_scale_35.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_35.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          126,
+          8,
+          181,
+          58
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          117,
+          77,
+          166,
+          127
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          123,
+          165,
+          193,
+          199
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "inclusion_122.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_122.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          18,
+          1,
+          71,
+          198
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          110,
+          75,
+          139,
+          199
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          134,
+          1,
+          158,
+          95
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          166,
+          1,
+          179,
+          26
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "scratches_234.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_234.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          1,
+          68,
+          179,
+          85
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          15,
+          137,
+          198,
+          158
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "scratches_148.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_148.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          129,
+          1,
+          144,
+          150
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          149,
+          1,
+          182,
+          199
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "crazing_110.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_110.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          105,
+          18,
+          193,
+          75
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          16,
+          89,
+          79
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "scratches_240.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_240.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          53,
+          132,
+          199,
+          160
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          61,
+          102,
+          199,
+          128
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          13,
+          75,
+          156,
+          88
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          123,
+          166,
+          195,
+          176
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "inclusion_71.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_71.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          76,
+          73,
+          114,
+          158
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          110,
+          66,
+          136,
+          112
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "rolled-in_scale_104.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_104.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          49,
+          67,
+          154,
+          159
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          78,
+          18,
+          153,
+          58
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "pitted_surface_116.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_116.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          4,
+          1,
+          183,
+          200
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          170,
+          54,
+          200,
+          199
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "inclusion_235.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_235.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          77,
+          94,
+          130,
+          179
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "patches_62.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_62.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          89,
+          34,
+          122,
+          126
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "scratches_88.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_88.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          103,
+          1,
+          116,
+          186
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          172,
+          1,
+          181,
+          193
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "rolled-in_scale_41.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_41.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          128,
+          66,
+          197,
+          199
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          120,
+          1,
+          192,
+          34
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "rolled-in_scale_216.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_216.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          14,
+          71,
+          69,
+          175
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          83,
+          69,
+          156,
+          165
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "rolled-in_scale_69.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_69.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          32,
+          91,
+          157,
+          186
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          48,
+          177,
+          164,
+          200
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "inclusion_196.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_196.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          125,
+          44,
+          149,
+          198
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          34,
+          63,
+          52,
+          113
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          166,
+          75,
+          198,
+          196
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          130,
+          8,
+          151,
+          65
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "pitted_surface_53.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_53.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          200,
+          198
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "crazing_148.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_148.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          4,
+          39,
+          85,
+          97
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "rolled-in_scale_128.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_128.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          106,
+          71,
+          197,
+          168
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "pitted_surface_22.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_22.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          1,
+          198,
+          198
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "inclusion_258.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_258.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          25,
+          6,
+          67,
+          192
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          130,
+          1,
+          175,
+          199
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "inclusion_231.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_231.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          111,
+          86,
+          128,
+          129
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          92,
+          137,
+          123,
+          198
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          57,
+          112,
+          87,
+          173
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "crazing_271.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_271.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          38,
+          19,
+          193,
+          67
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          2,
+          70,
+          70,
+          186
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          7,
+          125,
+          191,
+          184
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          96,
+          42,
+          190,
+          134
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "crazing_154.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_154.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          24,
+          90,
+          99
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          97,
+          45,
+          172,
+          117
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          98,
+          128,
+          182,
+          173
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "crazing_158.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_158.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          51,
+          57,
+          125,
+          135
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "patches_67.jpg",
+    "image_path": "src/model/min_model/data/origin/patches_67.jpg",
+    "objects": [
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          15,
+          75,
+          81,
+          147
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          143,
+          35,
+          179,
+          108
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          163,
+          163,
+          194,
+          200
+        ]
+      }
+    ],
+    "primary_class": "patches",
+    "primary_class_idx": 2
+  },
+  {
+    "filename": "rolled-in_scale_107.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_107.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          117,
+          94,
+          181,
+          198
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          73,
+          133,
+          115,
+          200
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_26.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_26.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          25,
+          1,
+          185,
+          50
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          79,
+          82,
+          199,
+          174
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "pitted_surface_294.jpg",
+    "image_path": "src/model/min_model/data/origin/pitted_surface_294.jpg",
+    "objects": [
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          66,
+          66,
+          197,
+          192
+        ]
+      },
+      {
+        "name": "pitted_surface",
+        "class_idx": 3,
+        "bbox": [
+          1,
+          90,
+          64,
+          199
+        ]
+      },
+      {
+        "name": "patches",
+        "class_idx": 2,
+        "bbox": [
+          51,
+          38,
+          78,
+          74
+        ]
+      }
+    ],
+    "primary_class": "pitted_surface",
+    "primary_class_idx": 3
+  },
+  {
+    "filename": "scratches_113.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_113.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          69,
+          1,
+          97,
+          199
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          53,
+          1,
+          69,
+          200
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          161,
+          170,
+          172,
+          193
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "rolled-in_scale_266.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_266.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          1,
+          22,
+          80,
+          151
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          121,
+          41,
+          195,
+          93
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  },
+  {
+    "filename": "crazing_288.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_288.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          3,
+          95,
+          85
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          16,
+          126,
+          165,
+          188
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "scratches_106.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_106.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          2,
+          27,
+          199,
+          53
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "crazing_86.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_86.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          43,
+          154,
+          112
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          97,
+          156,
+          174
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          127,
+          118,
+          200,
+          163
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          1,
+          4,
+          182,
+          72
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "inclusion_240.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_240.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          74,
+          94,
+          133,
+          187
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "inclusion_280.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_280.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          42,
+          29,
+          68,
+          197
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          48,
+          1,
+          66,
+          71
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "inclusion_66.jpg",
+    "image_path": "src/model/min_model/data/origin/inclusion_66.jpg",
+    "objects": [
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          64,
+          1,
+          108,
+          197
+        ]
+      }
+    ],
+    "primary_class": "inclusion",
+    "primary_class_idx": 1
+  },
+  {
+    "filename": "scratches_115.jpg",
+    "image_path": "src/model/min_model/data/origin/scratches_115.jpg",
+    "objects": [
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          47,
+          1,
+          75,
+          199
+        ]
+      },
+      {
+        "name": "scratches",
+        "class_idx": 4,
+        "bbox": [
+          29,
+          1,
+          44,
+          199
+        ]
+      },
+      {
+        "name": "inclusion",
+        "class_idx": 1,
+        "bbox": [
+          138,
+          86,
+          151,
+          121
+        ]
+      }
+    ],
+    "primary_class": "scratches",
+    "primary_class_idx": 4
+  },
+  {
+    "filename": "crazing_145.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_145.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          20,
+          9,
+          95,
+          83
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          27,
+          91,
+          164,
+          176
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "crazing_34.jpg",
+    "image_path": "src/model/min_model/data/origin/crazing_34.jpg",
+    "objects": [
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          27,
+          1,
+          158,
+          84
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          2,
+          88,
+          88,
+          168
+        ]
+      },
+      {
+        "name": "crazing",
+        "class_idx": 0,
+        "bbox": [
+          85,
+          143,
+          200,
+          200
+        ]
+      }
+    ],
+    "primary_class": "crazing",
+    "primary_class_idx": 0
+  },
+  {
+    "filename": "rolled-in_scale_198.jpg",
+    "image_path": "src/model/min_model/data/origin/rolled-in_scale_198.jpg",
+    "objects": [
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          49,
+          1,
+          161,
+          75
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          29,
+          124,
+          127,
+          199
+        ]
+      },
+      {
+        "name": "rolled-in_scale",
+        "class_idx": 5,
+        "bbox": [
+          130,
+          139,
+          190,
+          198
+        ]
+      }
+    ],
+    "primary_class": "rolled-in_scale",
+    "primary_class_idx": 5
+  }
+]

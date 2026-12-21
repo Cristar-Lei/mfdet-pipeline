@@ -1,0 +1,32 @@
+"""Canonical project paths shared by the Python services and tools."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+SRC_DIR = PROJECT_ROOT / "src"
+
+FRONTEND_REL = Path("src") / "frontend"
+FRONTEND_DIST_REL = FRONTEND_REL / "dist"
+
+MIN_MODEL_REL = Path("src") / "model" / "min_model"
+MIN_MODEL_DATA_REL = MIN_MODEL_REL / "data"
+CHECKPOINTS_REL = MIN_MODEL_DATA_REL / "checkpoints"
+MANIFEST_REL = MIN_MODEL_DATA_REL / "manifest"
+ORIGIN_REL = MIN_MODEL_DATA_REL / "origin"
+ANNOTATION_REL = MIN_MODEL_DATA_REL / "Annotation"
+
+CODEX_GATEWAY_REL = Path("src") / "gateway" / "codex-gateway"
+
+FRONTEND_DIR = PROJECT_ROOT / FRONTEND_REL
+FRONTEND_DIST_DIR = PROJECT_ROOT / FRONTEND_DIST_REL
+MIN_MODEL_DIR = PROJECT_ROOT / MIN_MODEL_REL
+MIN_MODEL_DATA_DIR = PROJECT_ROOT / MIN_MODEL_DATA_REL
+CHECKPOINTS_DIR = PROJECT_ROOT / CHECKPOINTS_REL
+MANIFEST_DIR = PROJECT_ROOT / MANIFEST_REL
+ORIGIN_DIR = PROJECT_ROOT / ORIGIN_REL
+ANNOTATION_DIR = PROJECT_ROOT / ANNOTATION_REL
+CODEX_GATEWAY_DIR = PROJECT_ROOT / CODEX_GATEWAY_REL
+
